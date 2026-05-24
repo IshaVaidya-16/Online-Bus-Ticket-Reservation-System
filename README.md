@@ -21,7 +21,7 @@ It also includes a dedicated **Admin Panel** for managing buses, routes, schedul
 
 ### Admin Features
 - Admin login panel
-- Add / update / delete bus
+- Add / update / delete/ search bus
 - Manage routes and schedules
 - View all bookings
 - Manage passenger records
