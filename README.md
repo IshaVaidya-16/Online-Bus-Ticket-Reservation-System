@@ -1,11 +1,9 @@
 #  Online Bus Ticket Reservation System
 
-The Online Bus Ticket Reservation System is a Java-based application developed to simplify the process of booking bus tickets digitally. The system allows users to view available buses, check seat availability, reserve seats, and manage bookings efficiently 
-through an interactive interface. 
+The Online Bus Ticket Reservation System is a Java-based application developed to simplify the process of booking bus tickets digitally. The system allows users to view available buses and  book tickets efficiently through an user-friendly interface. 
 The project is designed to reduce manual work involved in traditional ticket booking systems and provide a faster, more reliable reservation process.
 
-The application is developed using Java and JDBC for database connectivity. It stores passenger details, booking records, bus schedules, and seat information in a database for efficient management and retrieval. The system provides functionalities 
-such as user registration, login authentication, ticket booking, ticket cancellation, fare calculation, and viewing booking history.
+The application is developed using Java and JDBC for database connectivity. It stores passenger details, booking records, bus schedules, and seat information in a database for efficient management and retrieval. The system provides functionalities such as user registration, login authentication, ticket booking,fare calculation, and viewing booking history.
 It also includes a dedicated **Admin Panel** for managing buses, routes, schedules, and bookings.
 
 ---
